@@ -1,0 +1,11 @@
+{
+  "lastChecks": {
+    "workspace": 1764627600,
+    "dreaming": 1764627600,
+    "git": 1764627600,
+    "email": null,
+    "calendar": null,
+    "weather": null
+  },
+  "notes": "2026-12-02 13:35 TPE: heartbeat job failing since 10:42 TPE (5+ consecutive errors). Root cause: MiniMax 429 bursts + bogus fallback id minimax-portal/MiniMax-M2.7 in agents.defaults.model.fallbacks; MiniMax API itself healthy (HTTP 200). Diagnosed; fixes need owner approval - see memory/2026-12-02.md"
+}
