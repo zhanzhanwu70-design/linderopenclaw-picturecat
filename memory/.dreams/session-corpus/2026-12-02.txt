@@ -1,1 +1,47 @@
 [picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1367] Assistant: pong 🐱
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1413] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1419] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1422] User: Automation "heartbeat-picturecat" failed Cause: unknown
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1430] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1436] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1443] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1449] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1456] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1462] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1469] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1475] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1589] Assistant: 🚨 **Heartbeat failure diagnosed** (full report sent to Linder on Discord) - `heartbeat-picturecat` has failed every run since **10:42 TPE** (5+ consecutive errors); `heartbeat-greninja` / `heartbeat-celesteela` fail identically → gateway-wide. - Real cause
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1589] Assistant: --delivery-target owner`, `config set agents.defaults.model.fallbacks '["minimax/MiniMax-M3"]'`, and staggered anchors across agents. OpenAI is not usable as fallback right now (`credit_balance_exhausted`). - Notes saved to `memory/2026-12-02.md`; automatio
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1622] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1628] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1631] User: Automation "heartbeat-picturecat" failed Cause: unknown
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1641] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1647] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1654] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1660] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1667] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1673] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1680] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1686] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1693] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1699] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1767] Assistant: 🔻 **Heartbeat is now failing continuously** (not just in bursts) — refined diagnosis Since ~15:16 TPE every picturecat heartbeat run fails: 15:16 / 15:39 / 16:09 / 16:39 / 17:36 / 18:36. Only the 13:26 and 13:56 runs passed. The 14:56 alert you received is
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1767] Assistant: found". `openclaw models list --refresh` shows `minimax/MiniMax-M2.7` is **not** in the API-key provider's server catalog, so no M2.7 route is dependable. • **No working cross-provider fallback exists right now**: the only other provider is OpenAI, and its 
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1767] Assistant: the heartbeat anchors** across agents (greninja/celesteela/rowlet collide on the same minutes — that collision *is* the burst), and **top up OpenAI credits** to get a genuinely independent failover provider. Nothing was changed from this lane — job edits ar
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1779] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1785] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1796] User: Automation "heartbeat-picturecat" failed Cause: unknown
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1806] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1812] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1826] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/5015bedf-f704-4273-acda-d5404aa9f2b6#L2] Assistant: 🚨 **Heartbeat automation is failing — root cause found** (the "Cause: unknown" alert is misleading) **Scope** - `heartbeat-picturecat` has failed every run since **10:42 TPE** (5+ consecutive errors; job state `consecutiveErrors: 5`). - `heartbeat-greninja` a
+[picturecat/sessions/picturecat/5015bedf-f704-4273-acda-d5404aa9f2b6#L2] Assistant: reported error. **MiniMax is actually healthy:** direct API test at 13:2x TPE → HTTP 200 ×3 for MiniMax-M3. So this is burst/concurrency rate limiting, not an outage. Aggravating factor: every heartbeat run replays the whole main session (~50k input tokens, `s
+[picturecat/sessions/picturecat/5015bedf-f704-4273-acda-d5404aa9f2b6#L2] Assistant: ~50k tokens of main history; biggest TPM relief. Do the same for the other agents' heartbeat jobs. 2. `openclaw automations edit <jobId> --announce --channel discord --delivery-target owner` → fixes announce delivery for every agent. 3. `openclaw config set ag
+[picturecat/sessions/picturecat/5015bedf-f704-4273-acda-d5404aa9f2b6#L2] Assistant: `memory/2026-12-02.md` in the picturecat workspace.
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1832] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1846] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1852] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1866] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1872] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1886] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[picturecat/sessions/picturecat/03345118-23d7-4f28-9b80-049feb5df6f1#L1892] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
